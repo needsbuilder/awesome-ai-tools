@@ -1035,6 +1035,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Word Spinner](https://word-spinner.com/) — Word Spinner is the most advanced ai-based Article Rewriter and Paraphrase Tool online, capable of rewriting any words, phrases and sentences!
 - [Writefull Academizer](https://x.writefull.com/academizer) — Change your text from informal to formal and academic with Writefull's Academizer. Enter informal text and Writefull's AI makes it academic.
 - [Vocova](https://vocova.app) — AI transcription tool supporting 100+ languages with speaker diarization, URL import from 1000+ platforms, and bilingual side-by-side export.
+- [Keyvo](https://keyvo.needslab.ai/en/) — Cross-platform AI voice dictation app (macOS, Windows, iOS, Android) with hold-to-stream live typing, tap-to-clean editing, custom terms, and 36 languages.
 
 <a id="category-9"></a>
 ## 💬 Chatbots
